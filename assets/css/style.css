@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* start header home section  */
+.header-home{
+    background-image: url(../img/download.jpg);
+}
+/* End header home section  */
+
+
+/* Start touch home section  */
+.touch-home{
+    background: url(../img/Path\ 62.png) , url(../img/i-love-my-job-so-much_329181-2178.png);
+}
+/* End touch home section  */
